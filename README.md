@@ -16,6 +16,7 @@
 
 ## Async & Runtime
 
+- [nativella](https://github.com/lyrixx/nativella) - Runs a PHP web application as a desktop or mobile app, with PHP embedded in a Tauri app through a custom SAPI.
 - [oxidize](https://github.com/dziulatex/oxidize) - Moves a Symfony app to Rust one route at a time, with an optional Rust server in front of PHP.
 - [pasir](https://github.com/el7cosmos/pasir) - PHP application server written in Rust with embedded PHP execution.
 - [php-node](https://github.com/platformatic/php-node) - Run PHP applications within a Node.js process with in-memory communication.
